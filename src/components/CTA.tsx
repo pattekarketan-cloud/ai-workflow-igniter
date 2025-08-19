@@ -19,8 +19,9 @@ const CTA = () => {
             <Button 
               size="lg" 
               className="text-2xl px-12 py-6 bg-gradient-primary hover:opacity-90 accent-glow"
+              asChild
             >
-              🚀 Start Your AI Journey - ₹1,499 Only!
+              <a href="https://aiagentcourses.in/?add-to-cart=685">🚀 Start Your AI Journey - ₹1,499 Only!</a>
             </Button>
           </div>
 

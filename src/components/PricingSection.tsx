@@ -63,8 +63,9 @@ const PricingSection = () => {
             <Button 
               size="lg" 
               className="text-2xl px-12 py-6 mb-6 bg-gradient-primary hover:opacity-90 accent-glow w-full md:w-auto"
+              asChild
             >
-              🚀 Enroll Now - Save ₹3,500!
+              <a href="https://aiagentcourses.in/?add-to-cart=685">🚀 Enroll Now - Save ₹3,500!</a>
             </Button>
 
             <div className="text-sm text-foreground/60 space-y-2">

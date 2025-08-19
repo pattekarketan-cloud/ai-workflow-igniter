@@ -8,17 +8,17 @@ const Header = () => {
           AI Agent Courses
         </div>
         <nav className="hidden md:flex items-center gap-8">
-          <a href="#features" className="text-foreground/80 hover:text-primary transition-colors">
+          <a href="https://aiagentcourses.in/courses/master-of-ultimate-ai-agent-automate-your-entire-digital-workflow-with-ai/" className="text-foreground/80 hover:text-primary transition-colors">
             Features
           </a>
-          <a href="#pricing" className="text-foreground/80 hover:text-primary transition-colors">
+          <a href="https://aiagentcourses.in/" className="text-foreground/80 hover:text-primary transition-colors">
             Pricing
           </a>
-          <a href="#testimonials" className="text-foreground/80 hover:text-primary transition-colors">
+          <a href="https://aiagentcourses.in/" className="text-foreground/80 hover:text-primary transition-colors">
             Reviews
           </a>
-          <Button variant="outline" className="border-primary/30 hover:border-primary">
-            Getting Started
+          <Button variant="outline" className="border-primary/30 hover:border-primary" asChild>
+            <a href="https://aiagentcourses.in/">Getting Started</a>
           </Button>
         </nav>
       </div>

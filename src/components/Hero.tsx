@@ -58,8 +58,9 @@ const Hero = () => {
             <Button 
               size="lg" 
               className="text-xl px-8 py-6 bg-gradient-primary hover:opacity-90 hero-glow"
+              asChild
             >
-              🚀 Enroll Now - ₹1,499 Only!
+              <a href="https://aiagentcourses.in/?add-to-cart=685">🚀 Enroll Now - ₹1,499 Only!</a>
             </Button>
             <Button 
               variant="outline" 
