@@ -15,10 +15,10 @@ const CTA = () => {
             Don't miss this limited-time pricing!
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+          <div className="flex flex-col gap-4 justify-center mb-8">
             <Button 
               size="lg" 
-              className="text-2xl px-12 py-6 bg-gradient-primary hover:opacity-90 accent-glow"
+              className="text-lg md:text-2xl px-6 md:px-12 py-4 md:py-6 bg-gradient-primary hover:opacity-90 accent-glow w-full md:w-auto"
               asChild
             >
               <a href="https://aiagentcourses.in/?add-to-cart=685">🚀 Start Your AI Journey - ₹1,499 Only!</a>
