@@ -29,7 +29,7 @@ const FAQ = () => {
     },
     {
       question: "क्या refund policy है?",
-      answer: "हाँ, 30-day money-back guarantee है। अगर आप satisfied नहीं हैं तो full refund मिल जाएगा।"
+      answer: "अगर payment successful नहीं होता या enrollment नहीं होता तो 48 hours के अंदर automatic refund हो जाता है।"
     },
     {
       question: "Course material कैसे access करूं?",

@@ -18,7 +18,7 @@ const Header = () => {
             Reviews
           </a>
           <Button variant="outline" className="border-primary/30 hover:border-primary" asChild>
-            <a href="https://aiagentcourses.in/">Getting Started</a>
+            <a href="https://aiagentcourses.in/my-account/">Getting Started</a>
           </Button>
         </nav>
       </div>

@@ -66,8 +66,9 @@ const Hero = () => {
               variant="outline" 
               size="lg" 
               className="text-xl px-8 py-6 border-primary/30 hover:border-primary hover:bg-primary/10"
+              asChild
             >
-              Watch Demo
+              <a href="https://youtu.be/GFqCiaMGrjI?si=y_OedLWcsDJHnWUP" target="_blank" rel="noopener noreferrer">Watch Demo</a>
             </Button>
           </div>
 
@@ -75,11 +76,11 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-6 text-sm text-foreground/70">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 bg-success rounded-full animate-pulse"></span>
-              <span>4 students enrolled today</span>
+              <span>125 students enrolled today</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-warning">⭐</span>
-              <span>5.0/5 Rating (1 Reviews)</span>
+              <span>5.0/5 Rating (45 Reviews)</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 bg-primary rounded-full animate-pulse"></span>

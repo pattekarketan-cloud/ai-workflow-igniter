@@ -34,10 +34,6 @@ const CTA = () => {
               <span className="w-2 h-2 bg-primary rounded-full"></span>
               <span>Lifetime Support</span>
             </div>
-            <div className="flex items-center justify-center gap-2">
-              <span className="w-2 h-2 bg-accent rounded-full"></span>
-              <span>Money-back Guarantee</span>
-            </div>
           </div>
 
           <div className="mt-8 p-4 bg-accent/10 border border-accent/20 rounded-lg">
