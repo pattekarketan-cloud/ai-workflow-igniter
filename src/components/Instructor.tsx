@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import instructorImage from "@/assets/instructor-ketan.jpg";
+const instructorImage = "/lovable-uploads/63bebd04-95c0-468e-b132-72d0c662855b.png";
 
 const Instructor = () => {
   return (

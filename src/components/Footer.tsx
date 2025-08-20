@@ -18,13 +18,13 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <div className="space-y-2">
-              <a href="#features" className="block text-foreground/70 hover:text-primary transition-colors">
+              <a href="https://aiagentcourses.in/courses/master-of-ultimate-ai-agent-automate-your-entire-digital-workflow-with-ai/" className="block text-foreground/70 hover:text-primary transition-colors">
                 Course Features
               </a>
-              <a href="#pricing" className="block text-foreground/70 hover:text-primary transition-colors">
+              <a href="https://aiagentcourses.in/" className="block text-foreground/70 hover:text-primary transition-colors">
                 Pricing
               </a>
-              <a href="#testimonials" className="block text-foreground/70 hover:text-primary transition-colors">
+              <a href="https://aiagentcourses.in/" className="block text-foreground/70 hover:text-primary transition-colors">
                 Reviews
               </a>
             </div>
